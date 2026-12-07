@@ -1,0 +1,75 @@
+{
+    "dataset_rows": 3000,
+    "legitimate": 1500,
+    "phishing": 1500,
+    "best_model": "SVM",
+    "best_params": {
+        "Random Forest": {
+            "max_depth": 8,
+            "n_estimators": 100
+        },
+        "SVM": {
+            "model__C": 10,
+            "model__kernel": "rbf"
+        }
+    },
+    "models": {
+        "Logistic Regression": {
+            "accuracy": 0.9573,
+            "precision": 0.9725,
+            "recall": 0.9413,
+            "f1": 0.9566,
+            "roc_auc": 0.9945
+        },
+        "Decision Tree": {
+            "accuracy": 0.9693,
+            "precision": 0.9889,
+            "recall": 0.9493,
+            "f1": 0.9687,
+            "roc_auc": 0.9932
+        },
+        "Random Forest": {
+            "accuracy": 0.9853,
+            "precision": 0.9973,
+            "recall": 0.9733,
+            "f1": 0.9852,
+            "roc_auc": 0.9996
+        },
+        "SVM": {
+            "accuracy": 0.9867,
+            "precision": 0.9893,
+            "recall": 0.984,
+            "f1": 0.9866,
+            "roc_auc": 0.9996
+        }
+    },
+    "neural_network": {
+        "accuracy": 0.9933,
+        "precision": 0.9973,
+        "recall": 0.9893,
+        "f1": 0.9933,
+        "roc_auc": 0.9999
+    },
+    "cross_validation": {
+        "Logistic Regression": {
+            "cv_f1_mean": 0.9513,
+            "cv_f1_std": 0.0103
+        },
+        "Decision Tree": {
+            "cv_f1_mean": 0.963,
+            "cv_f1_std": 0.0065
+        },
+        "Random Forest": {
+            "cv_f1_mean": 0.989,
+            "cv_f1_std": 0.0027
+        },
+        "SVM": {
+            "cv_f1_mean": 0.9728,
+            "cv_f1_std": 0.0042
+        },
+        "Neural Network": {
+            "cv_f1_mean": 0.9859,
+            "cv_f1_std": 0.0034
+        }
+    }
+}

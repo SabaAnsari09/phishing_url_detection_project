@@ -1,0 +1,10 @@
+Model: SVM
+
+              precision    recall  f1-score   support
+
+  Legitimate       0.98      0.99      0.99       375
+    Phishing       0.99      0.98      0.99       375
+
+    accuracy                           0.99       750
+   macro avg       0.99      0.99      0.99       750
+weighted avg       0.99      0.99      0.99       750
